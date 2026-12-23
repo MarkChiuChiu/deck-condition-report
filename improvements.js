@@ -72,7 +72,7 @@
       if(s.image){ctx.fillText('Photo date & time: '+(s.time||'NOT PROVIDED').replace('T',' '),x+w/2,yy+4,w-20);yy+=28}
       if(s.remark){for(const line of wrap(ctx,'Remarks: '+s.remark,w-25,2)){ctx.fillText(line,x+w/2,yy+4);yy+=23}}
     }
-    ctx.textAlign='right';ctx.font='18px sans-serif';ctx.fillText('Version: 2024-6-1   |   '+(pi+1)+' / '+pages.length,1180,1725);
+    ctx.textAlign='right';ctx.font='18px sans-serif';ctx.fillText('Version: 2026/12/01   |   '+(pi+1)+' / '+pages.length,1180,1725);
     return bytes64(c.toDataURL('image/jpeg',0.86).split(',')[1]);
   }
   function createPdf(images){

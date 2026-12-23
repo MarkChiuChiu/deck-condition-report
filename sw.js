@@ -1,6 +1,6 @@
-const CACHE = 'deck-condition-v3';
+const CACHE = 'deck-condition-v4';
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(['./', './index.html', './manifest.webmanifest', './improvements.js', './versions.js'])));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(['./', './index.html', './manifest.webmanifest', './improvements.js', './versions.js', './quality.js'])));
   self.skipWaiting();
 });
 self.addEventListener('activate', event => {
